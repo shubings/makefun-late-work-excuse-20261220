@@ -16,7 +16,7 @@ ENTRY = (
     "Download, arrive forgiven!"
 )
 
-LIMIT = 160
+LIMIT = 160  # brief limit; the sealed gate itself allows up to 500
 
 
 def output_path() -> str:
